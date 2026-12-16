@@ -37,7 +37,9 @@ export default function SplitSection({
               isImageRight ? 'md:order-2' : 'md:order-1',
             )}
           >
-            {hasValidImage && <Image src={imageSrc} alt={imageAlt} width={800} height={600} />}
+            {hasValidImage && (
+              <Image src={imageSrc} alt={imageAlt} width={800} height={600} quality={85} />
+            )}
           </div>
 
           {/* Content */}

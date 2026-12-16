@@ -26,6 +26,8 @@ export default function PlatformShowcase({
               title={mainImageAlt}
               width={800}
               height={400}
+              quality={85}
+              sizes="(max-width: 1024px) 100vw, 1024px"
               className="w-full h-auto"
             />
           </div>

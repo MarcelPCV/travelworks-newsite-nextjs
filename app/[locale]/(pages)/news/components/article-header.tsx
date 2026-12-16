@@ -37,6 +37,7 @@ export function ArticleHeader({
           src={article.coverImage}
           alt={article.title}
           fill
+          quality={85}
           className="object-cover"
           placeholder="blur"
           blurDataURL={getBlurDataURL()}

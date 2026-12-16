@@ -22,6 +22,11 @@ export default function ImageBlock({
   ctaLink,
   backgroundColor,
 }: ImageBlockModel) {
+  const imageSizes =
+    maxWidth && /^\d+(\.\d+)?px$/.test(maxWidth)
+      ? `(max-width: ${maxWidth}) 100vw, ${maxWidth}`
+      : '100vw';
+
   return (
     <div>
       <div
@@ -57,7 +62,15 @@ export default function ImageBlock({
           <div className="w-full mt-5">
             <div className="mx-auto w-full" style={{ maxWidth }}>
               <div className="relative w-full overflow-hidden rounded-lg">
-                <Image src={imageSrc} alt={altText} width={800} height={450} className="w-full" />
+                <Image
+                  src={imageSrc}
+                  alt={altText}
+                  width={800}
+                  height={450}
+                  quality={85}
+                  sizes={imageSizes}
+                  className="w-full"
+                />
               </div>
 
               {hasCaption && captionText && (

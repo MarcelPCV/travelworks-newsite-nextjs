@@ -62,7 +62,7 @@ export default function SplitBannerSection({
             className={`relative flex items-center min-h-68 overflow-hidden md:min-h-96 lg:min-h-112 ${imageOrderClassName}`}
           >
             {hasValidImageSrc ? (
-              <Image src={imageSrc} alt={imageAlt ?? ''} width={800} height={600} />
+              <Image src={imageSrc} alt={imageAlt ?? ''} width={800} height={600} quality={85} />
             ) : null}
           </div>
 

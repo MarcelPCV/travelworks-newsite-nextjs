@@ -70,6 +70,8 @@ export default function HeroCarousel({
                   alt=""
                   fill
                   priority={index === 0}
+                  quality={85}
+                  sizes="(max-width: 1600px) 100vw, 1600px"
                   className="
                     hidden
                     md:block
@@ -97,6 +99,7 @@ export default function HeroCarousel({
                         alt={stripHtml(slide.titlePlain ?? '')}
                         fill
                         priority={index === 0}
+                        quality={85}
                         sizes="(max-width: 1600px) 100vw, 1600px"
                         className="object-cover"
                       />

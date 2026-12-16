@@ -20,6 +20,13 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Images
+
+Prominent photos and product screenshots use Next.js image optimization at quality 85.
+Responsive image sizes should match the displayed width; source files still need enough
+pixels for large or high-density screens. Quality 75 remains available for existing
+image URLs and less prominent images.
+
 ## Analytics consent
 
 PostHog is initialized only after c15t has resolved the visitor's consent and the

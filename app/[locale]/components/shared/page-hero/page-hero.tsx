@@ -29,6 +29,7 @@ export default function PageHero({
                   alt="Travelworks hero highlight"
                   fill
                   priority
+                  quality={85}
                   className="rounded-md object-cover shadow-2xl"
                   sizes="100vw"
                 />
@@ -82,8 +83,9 @@ export default function PageHero({
                   alt="Travelworks platform preview"
                   fill
                   priority
+                  quality={85}
                   className="rounded-2xl border-2 border-white object-cover"
-                  sizes="50vw"
+                  sizes="(min-width: 1600px) 860px, 55vw"
                 />
               </div>
             ) : (
