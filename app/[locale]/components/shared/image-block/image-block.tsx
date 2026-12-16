@@ -67,7 +67,7 @@ export default function ImageBlock({
                   alt={altText}
                   width={800}
                   height={450}
-                  quality={85}
+                  quality={100}
                   sizes={imageSizes}
                   className="w-full"
                 />

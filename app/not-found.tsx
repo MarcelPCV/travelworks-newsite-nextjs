@@ -22,6 +22,7 @@ export default async function NotFound() {
     >
       <section className="text-center">
         <Image
+          quality={100}
           src={logoSrc}
           alt={logoAlt}
           width={330}

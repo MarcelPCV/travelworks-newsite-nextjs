@@ -81,6 +81,7 @@ export default async function FeatureSection({
         <div className="flex items-center justify-center">
           <div className="relative h-full min-h-[300px] w-full max-w-[650px]">
             <Image
+              quality={100}
               src={imageSrc}
               alt={sectionTitle}
               title={sectionTitle}

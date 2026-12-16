@@ -70,6 +70,7 @@ export default async function TravelWorksFeatures({
         {/* Background Image */}
         <div className="absolute inset-[-110px] flex justify-center">
           <Image
+            quality={100}
             src="/images/pages/travel-agency-software/benefits/background.svg"
             alt=""
             width={1200}

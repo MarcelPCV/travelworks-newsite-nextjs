@@ -178,6 +178,7 @@ export default function PlanningDemoSection({ countries, locale, model }: Props)
           <div className="hidden md:block">
             {model.image.linkHref && model.image.placeholderLabel && (
               <Image
+                quality={100}
                 src={model.image.linkHref}
                 alt={model.image.placeholderLabel}
                 width={1000}

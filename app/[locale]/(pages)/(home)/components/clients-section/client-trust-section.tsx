@@ -30,6 +30,7 @@ export default function ClientTrustSection({
                 {/* Logo */}
                 <div className="relative h-32 md:h-40 lg:42 w-48 mb-3">
                   <Image
+                    quality={100}
                     src={client.logo}
                     alt={client.name}
                     title={client.name}

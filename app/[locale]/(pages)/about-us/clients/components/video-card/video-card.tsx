@@ -29,6 +29,7 @@ export default function VideoCard({ video, onOpen }: Props) {
       >
         <div className="group relative aspect-video overflow-hidden rounded-xl bg-gray-600">
           <Image
+            quality={100}
             fill
             src={video.thumbnail}
             alt={video.author}

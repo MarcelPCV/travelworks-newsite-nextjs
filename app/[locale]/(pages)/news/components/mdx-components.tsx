@@ -71,6 +71,7 @@ export const newsMdxComponents: MDXComponents = {
   ),
   img: (props) => (
     <Image
+      quality={100}
       src={props.src || '/images/components/hero-carousel/hero.png'}
       alt={props.alt || ''}
       width={1200}

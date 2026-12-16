@@ -26,6 +26,7 @@ function NewsCard({ item }: { item: NewsItem }) {
     >
       {item.imageSrc ? (
         <Image
+          quality={100}
           src={item.imageSrc}
           alt=""
           fill

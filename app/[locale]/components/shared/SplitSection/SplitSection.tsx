@@ -38,7 +38,7 @@ export default function SplitSection({
             )}
           >
             {hasValidImage && (
-              <Image src={imageSrc} alt={imageAlt} width={800} height={600} quality={85} />
+              <Image src={imageSrc} alt={imageAlt} width={800} height={600} quality={100} />
             )}
           </div>
 

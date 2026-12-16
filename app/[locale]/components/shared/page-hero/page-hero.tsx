@@ -29,7 +29,7 @@ export default function PageHero({
                   alt="Travelworks hero highlight"
                   fill
                   priority
-                  quality={85}
+                  quality={100}
                   className="rounded-md object-cover shadow-2xl"
                   sizes="100vw"
                 />
@@ -42,6 +42,7 @@ export default function PageHero({
               {logoImageSrc && (
                 <div className="flex justify-center">
                   <Image
+                    quality={100}
                     src={logoImageSrc}
                     alt={title ? `${title}` : ''}
                     width={logoWidth}
@@ -65,6 +66,7 @@ export default function PageHero({
               <div className="mt-10 flex w-full justify-center">
                 {ctaImageSrc && (
                   <Image
+                    quality={100}
                     src={ctaImageSrc}
                     alt="Travelworks call to action image"
                     width={ctaWidth}
@@ -83,7 +85,7 @@ export default function PageHero({
                   alt="Travelworks platform preview"
                   fill
                   priority
-                  quality={85}
+                  quality={100}
                   className="rounded-2xl border-2 border-white object-cover"
                   sizes="(min-width: 1600px) 860px, 55vw"
                 />

@@ -21,6 +21,7 @@ export default async function ClientsHero({ title, subtitle }: ClientsHeroProps)
     <section className="relative bg-brand-blue text-white">
       <div className="absolute inset-0 top-0 left-1/2 -translate-x-1/2 z-10 overflow-hidden w-full h-full">
         <Image
+          quality={100}
           src="/images/pages/about-us/clients/globe.svg"
           alt="TravelWorks"
           height={1200}

@@ -49,6 +49,7 @@ export default function SplitSection({
         >
           {hasValidImageSrc ? (
             <Image
+              quality={100}
               src={imageSrc}
               alt={imageAlt ?? ''}
               width={800}

@@ -22,10 +22,9 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 
 ## Images
 
-Prominent photos and product screenshots use Next.js image optimization at quality 85.
-Responsive image sizes should match the displayed width; source files still need enough
-pixels for large or high-density screens. Quality 75 remains available for existing
-image URLs and less prominent images.
+Next.js-optimized images use quality 100, which increases download sizes and cannot
+recover detail missing from the source files. Responsive image sizes should match the
+displayed width. Qualities 75 and 85 remain available for existing image URLs.
 
 ## Analytics consent
 

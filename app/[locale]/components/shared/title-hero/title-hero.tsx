@@ -10,6 +10,7 @@ export default function TitleHero({ title, imageSrc }: TitleHeroProps) {
     <section className="overflow-hidden bg-[#015CAA] h-30 md:h-40  text-white">
       <div className="relative mx-auto max-w-[1600px] h-full">
         <Image
+          quality={100}
           src={imageSrc ? imageSrc : ''}
           alt=""
           width={600}

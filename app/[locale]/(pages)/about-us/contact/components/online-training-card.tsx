@@ -15,6 +15,7 @@ export default function OnlineTrainingCard() {
 
       <div className="mt-5 flex min-h-45 items-center justify-center rounded-md border border-dashed border-brand-blue/40 bg-slate-50 text-center text-[0.95rem] text-brand-blue/70">
         <Image
+          quality={100}
           src="/images/pages/about-us/contact/training.png"
           alt={t('imageAlt')}
           width={600}

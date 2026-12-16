@@ -25,6 +25,7 @@ export default function WhyTravelworks({ title, items }: WhyTravelworksSection) 
           <Link href={item.blockLink ?? '#'} key={index} className="group flex min-h-104 flex-col">
             <div className="relative h-60 overflow-hidden bg-[#ebe6dc] transition-colors duration-300 group-hover:bg-amber-100">
               <Image
+                quality={100}
                 src={item.imageHref}
                 alt={item.imageAlt ?? ''}
                 title={item.imageAlt ?? ''}

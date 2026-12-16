@@ -11,6 +11,7 @@ function FeatureCards({ item }: { item: FeatureCard }) {
       {item.image.src && (
         <div className="relative h-20 w-20 overflow-hidden rounded-full shadow-xl shadow-brand-blue/20 border-b-4 border-amber-500">
           <Image
+            quality={100}
             src={item.image.src ?? '/'}
             alt={item.image.alt ?? ''}
             title={item.image.alt ?? ''}

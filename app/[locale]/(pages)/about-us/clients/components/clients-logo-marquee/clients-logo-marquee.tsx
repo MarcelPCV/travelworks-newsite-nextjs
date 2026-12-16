@@ -26,6 +26,7 @@ export default function ClientsLogoMarquee({ clients }: ClientsLogoMarqueeProps)
               className="relative shrink-0 h-40 flex items-center justify-center"
             >
               <Image
+                quality={100}
                 height={200}
                 width={200}
                 src={client.logo.src}

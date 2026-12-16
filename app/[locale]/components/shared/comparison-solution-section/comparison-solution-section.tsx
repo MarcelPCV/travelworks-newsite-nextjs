@@ -31,6 +31,7 @@ export default function ComparisonSolutionSection({
           <div className="relative min-h-[21rem] sm:min-h-[26rem] lg:min-h-full">
             {imageSrc ? (
               <Image
+                quality={100}
                 src={imageSrc}
                 alt={imageAlt ?? ''}
                 fill

@@ -11,7 +11,7 @@ export default function TourOnlineCTA({ imageSrc, imageAlt, ctaLink, ctaText }: 
       )}
     >
       <div className="relative h-44 w-full max-w-[450px] overflow-hidden rounded-md">
-        <Image src={imageSrc} alt={imageAlt} fill />
+        <Image quality={100} src={imageSrc} alt={imageAlt} fill />
       </div>
 
       <Link

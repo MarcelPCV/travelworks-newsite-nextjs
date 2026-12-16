@@ -24,6 +24,7 @@ export function FeaturedNewsCard({
       <div className="grid gap-0 md:grid-cols-2">
         <Link href={href} className="relative block min-h-65">
           <Image
+            quality={100}
             src={article.coverImage}
             alt={article.title}
             fill

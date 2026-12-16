@@ -158,6 +158,7 @@ export default function ConsentManager({ children }: { children: ReactNode }) {
           <ConsentBanner.Header className={styles.bannerHeader}>
             <div className={styles.logo}>
               <Image
+                quality={100}
                 src={isFrench ? '/images/branding/pcvoyages.svg' : '/images/branding/travelworks.svg'}
                 alt={isFrench ? 'PcVoyages' : 'TravelWorks'}
                 width={135}

@@ -74,6 +74,7 @@ export default function ContactBarSection({
           >
             {locale === 'fr-ca' ? (
               <Image
+                quality={100}
                 src="/images/branding/pcvoyages.svg"
                 alt="PC Voyages"
                 width={0}
@@ -82,6 +83,7 @@ export default function ContactBarSection({
               />
             ) : (
               <Image
+                quality={100}
                 src="/images/branding/travelworks.svg"
                 alt="TravelWorks"
                 width={0}
@@ -143,7 +145,7 @@ export default function ContactBarSection({
             target="_blank"
             rel="noopener noreferrer"
           >
-            <Image src="/images/branding/youtube.svg" alt="YouTube" width={35} height={35} />
+            <Image quality={100} src="/images/branding/youtube.svg" alt="YouTube" width={35} height={35} />
           </a>
           <a
             href="https://www.linkedin.com/company/travelworks---pc-voyages"
@@ -151,7 +153,7 @@ export default function ContactBarSection({
             target="_blank"
             rel="noopener noreferrer"
           >
-            <Image src="/images/branding/linkedin.svg" alt="LinkedIn" width={35} height={35} />
+            <Image quality={100} src="/images/branding/linkedin.svg" alt="LinkedIn" width={35} height={35} />
           </a>
           <a
             href="https://www.facebook.com/TravelWorks-Div-of-PC-Voyages-113096271414403"
@@ -159,7 +161,7 @@ export default function ContactBarSection({
             target="_blank"
             rel="noopener noreferrer"
           >
-            <Image src="/images/branding/facebook.svg" alt="Facebook" width={35} height={35} />
+            <Image quality={100} src="/images/branding/facebook.svg" alt="Facebook" width={35} height={35} />
           </a>
 
           {showBackToTop && (

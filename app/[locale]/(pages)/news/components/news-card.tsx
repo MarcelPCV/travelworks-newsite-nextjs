@@ -25,6 +25,7 @@ export function NewsCard({
     <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
       <Link href={href} className="relative block aspect-video overflow-hidden">
         <Image
+          quality={100}
           src={article.thumbnail}
           alt={article.title}
           fill

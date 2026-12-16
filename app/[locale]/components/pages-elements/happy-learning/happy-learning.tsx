@@ -19,7 +19,7 @@ export default function ImageHappyLearning({
       {imageSrc && (
         <div className="mx-auto w-full" style={imageContainerStyle}>
           <div className="relative w-full overflow-hidden rounded-lg">
-            <Image src={imageSrc} alt={altText} width={800} height={450} className="w-full" />
+            <Image quality={100} src={imageSrc} alt={altText} width={800} height={450} className="w-full" />
           </div>
         </div>
       )}

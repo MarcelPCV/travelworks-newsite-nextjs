@@ -126,7 +126,7 @@ export default function AskForDemoFormSection({ countries, locale }: Props) {
     <section className="bg-[#ebebee] py-8 sm:py-10 lg:py-12">
       <div className="mx-auto grid w-full max-w-[1600px] grid-cols-1 gap-5 px-4 sm:px-6 lg:grid-cols-[1.05fr_0.95fr] lg:px-8">
         <div className="relative p-6 sm:min-h-120">
-          <Image src="/images/pages/ask-for-demo/demo.webp" alt="" width={800} height={400} />
+          <Image quality={100} src="/images/pages/ask-for-demo/demo.webp" alt="" width={800} height={400} />
         </div>
 
         <div className="relative z-10 rounded-xl bg-transparent">

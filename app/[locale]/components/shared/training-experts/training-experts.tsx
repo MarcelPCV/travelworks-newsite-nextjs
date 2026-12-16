@@ -7,6 +7,7 @@ export default function ProductKnowledgeExpert({ heading, person, quote, bio }: 
       {/* Background Graphic */}
       <div className="absolute inset-0 opacity-10">
         <Image
+          quality={100}
           src="/images/world-network.svg"
           alt=""
           fill
@@ -31,6 +32,7 @@ export default function ProductKnowledgeExpert({ heading, person, quote, bio }: 
               style={{ borderColor: '#f5b544' }}
             >
               <Image
+                quality={100}
                 src={person.image.src}
                 alt={person.image.alt}
                 fill

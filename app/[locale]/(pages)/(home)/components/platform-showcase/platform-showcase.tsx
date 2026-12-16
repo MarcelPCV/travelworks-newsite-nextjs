@@ -26,7 +26,7 @@ export default function PlatformShowcase({
               title={mainImageAlt}
               width={800}
               height={400}
-              quality={85}
+              quality={100}
               sizes="(max-width: 1024px) 100vw, 1024px"
               className="w-full h-auto"
             />
@@ -39,6 +39,7 @@ export default function PlatformShowcase({
           <p className="text-xl mt-4 text-white text-align-center md:mr-2">{description}</p>
           <div className="max-w-[180px]">
             <Image
+              quality={100}
               src={secondaryImage}
               alt={secondaryImageAlt}
               title={secondaryImageAlt}

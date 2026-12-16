@@ -184,6 +184,7 @@ export function NavbarDesktopContent({
         >
           {isFrenchLocale ? (
             <Image
+              quality={100}
               src="/images/branding/pcvoyages.svg"
               alt="PC Voyages"
               width={0}
@@ -192,6 +193,7 @@ export function NavbarDesktopContent({
             />
           ) : (
             <Image
+              quality={100}
               src="/images/branding/travelworks.svg"
               alt="TravelWorks"
               width={0}
