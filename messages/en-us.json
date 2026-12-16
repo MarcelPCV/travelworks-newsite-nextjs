@@ -225,7 +225,7 @@
             "title": "Integrated to <strong>GDS</strong> and <strong>Booking Engines</strong>",
             "description": "Make a reservation with your current booking engines (Sabre, Galileo, Amadeus, Worldspan, SIREV), the invoice will be automatically generated in our software. The same as with insurance companies.",
             "imageAlt": "Integrated to GDS and Booking Engines",
-            "blockLink": "/travel-agency-software/integrations"
+            "blockLink": "/integrations"
           },
           "2": {
             "title": "<strong>Cloud System</strong>, a Turnkey Solution",

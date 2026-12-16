@@ -225,7 +225,7 @@
             "title": "Intégré aux <strong>GDS</strong> et aux <strong>moteurs de réservation</strong>",
             "description": "Effectuez vos réservations avec vos moteurs de réservation actuels (Sabre, Galileo, Amadeus, Worldspan, SIREV). Les factures sont automatiquement générées dans notre logiciel. Il en va de même pour les compagnies d'assurance.",
             "imageAlt": "Intégré aux GDS et aux moteurs de réservation",
-            "blockLink": "/fr/logiciel-agence-voyage/integrations"
+            "blockLink": "/fr/integrations"
           },
           "2": {
             "title": "<strong>Système infonuagique</strong>, une solution clé en main",

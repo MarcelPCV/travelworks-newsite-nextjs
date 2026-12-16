@@ -38,7 +38,9 @@ export default function WhyTravelworks({ title, items }: WhyTravelworksSection) 
 
             <div className="flex flex-1 flex-col bg-gray-800 px-6 py-12 text-neutral-canvas transition-colors duration-300 group-hover:bg-brand-blue">
               <div className="flex items-start justify-between gap-4">
-                <h3 className="text-[1.4rem] font-medium leading-tight">{item.title}</h3>
+                <h3 className="text-[1.4rem] font-medium leading-tight">
+                  {item.title}
+                </h3>
 
                 <ArrowRight
                   className="mt-1 h-7 w-7 shrink-0 text-brand-orange-light transition-transform duration-300 group-hover:translate-x-1"
@@ -46,7 +48,9 @@ export default function WhyTravelworks({ title, items }: WhyTravelworksSection) 
                 />
               </div>
 
-              <p className="mt-5 type-normal-16 text-neutral-canvas/90">{item.description}</p>
+              <p className="mt-5 type-normal-16 text-neutral-canvas/90">
+                {item.description}
+              </p>
             </div>
           </Link>
         ))}
