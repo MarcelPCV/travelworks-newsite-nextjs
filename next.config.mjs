@@ -15,6 +15,9 @@ const archivedEnglishNewsSlugs = [
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  experimental: {
+    agentUpgrade: 'security',
+  },
   async redirects() {
     return [
       {
