@@ -118,6 +118,10 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
               topLinkHref: card.topLinkHref ? t(card.topLinkHref) : undefined,
               items: card.items.map((item) => t(item)),
               ctaLabel: card.ctaLabel ? t(card.ctaLabel) : undefined,
+              ctaHref:
+                (card.id === 'advanced-reports' || card.id === 'mobile-solutions') && card.ctaHref
+                  ? t(card.ctaHref)
+                  : card.ctaHref,
             }));
 
             return (
@@ -132,6 +136,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
               <YoutubeVideoSection
                 key={index}
                 {...layout}
+                loading="lazy"
                 heading={typeof layout.heading === 'string' ? t(layout.heading) : ''}
                 videoId={typeof layout.videoId === 'string' ? t(layout.videoId) : ''}
                 channelLabel={typeof layout.channelLabel === 'string' ? t(layout.channelLabel) : ''}

@@ -53,7 +53,7 @@ const defaultCards: FeatureMasonryCard[] = [
       'block-type-features-masonry.advanced-reports.items.2',
     ],
     ctaLabel: 'block-type-features-masonry.advanced-reports.ctaLabel',
-    ctaHref: '#',
+    ctaHref: 'block-type-features-masonry.advanced-reports.ctaHref',
   },
   {
     id: 'mobile-solutions',
@@ -65,7 +65,7 @@ const defaultCards: FeatureMasonryCard[] = [
       'block-type-features-masonry.mobile-solutions.items.2',
     ],
     ctaLabel: 'block-type-features-masonry.mobile-solutions.ctaLabel',
-    ctaHref: '#',
+    ctaHref: 'block-type-features-masonry.mobile-solutions.ctaHref',
   },
   {
     id: 'travel-agents-commissions',

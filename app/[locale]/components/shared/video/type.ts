@@ -5,6 +5,7 @@ export type YoutubeVideoModel = {
   heading?: ReactNode;
   videoId?: string;
   channelLabel?: string;
+  loading?: 'eager' | 'lazy';
   className?: string;
   description?: ReactNode;
 };

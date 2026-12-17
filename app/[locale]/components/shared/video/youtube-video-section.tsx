@@ -7,6 +7,7 @@ export default function YoutubeVideoSection({
   heading,
   videoId,
   channelLabel,
+  loading,
   className,
   description,
 }: YoutubeVideoModel) {
@@ -47,7 +48,7 @@ export default function YoutubeVideoSection({
       </h2>
 
       {/* Use the dedicated player component */}
-      <YouTubePlayer videoId={videoId} channelLabel={channelLabel} />
+      <YouTubePlayer videoId={videoId} channelLabel={channelLabel} loading={loading} />
     </section>
   );
 }
